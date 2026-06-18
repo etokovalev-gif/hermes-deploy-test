@@ -1,0 +1,12 @@
+{
+  "name": "hermes-deploy-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny static HTML deployment test for Hermes Agent.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
